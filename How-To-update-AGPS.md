@@ -1,9 +1,9 @@
 AGPS files need to be downloaded from the Huami servers, then sent to the watch.  This can be achieved with the following method
 
 1. Use the huami-token python tool to download the AGPS files
-  a. git clone https://github.com/piggz/huami-token
+ a. git clone https://github.com/piggz/huami-token
 2. Use the Amazfish custom button handling to script downloading the files and uploading to the device
-  a. Create a script harbour-amazfish.script.sh with the following content
+ a. Create a script harbour-amazfish.script.sh with the following content
 ```
 #!/bin/sh
 if [ "$1" == "3" ]; then
@@ -18,4 +18,4 @@ fi;
 
 ``` 
   Change the method, email and passowrd to match your huami/amazfit account type (see the docs for huami-token)
-  b. In Amazfish, Settings, Application, Button Actions, set the Tripe  Press Action to Custom Script
+ b. In Amazfish, Settings, Application, Button Actions, set the Tripe  Press Action to Custom Script
