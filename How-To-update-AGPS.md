@@ -5,7 +5,7 @@ AGPS files need to be downloaded from the Huami servers, then sent to the watch.
   - git clone https://github.com/piggz/huami-token
 2. Use the Amazfish custom button handling to script downloading the files and uploading to the device
 
-  - Create a script harbour-amazfish.script.sh with the following content
+  - Create a script harbour-amazfish-script.sh with the following content
 ```
 #!/bin/sh
 if [ "$1" == "3" ]; then
